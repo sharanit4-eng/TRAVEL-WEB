@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Time Memories</title>
+<style>
+    /* Basic Reset */
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f0f9ff;
+        color: #333;
+    }
+
+    /* Header */
+    header {
+        background-color: #2563eb;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2rem;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #13ec1a;
+        transition: 0.3s;
+    }
+
+    /* Hero Section */
+    .hero {
+        background-color: #0fb7ef;
+        background-image:download.jpg;
+        color: white;
+        padding: 80px 20px;
+        text-align: center;
+        border-bottom: 2px solid #e2e8f0;
+        animation: fadeZoom 1.5s ease forwards;
+        opacity: 0;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    @keyframes fadeZoom {
+        0% { opacity: 0; transform: scale(0.9); }
+        100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* Sections */
+    section {
+        padding: 50px 20px;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    h2 {
+        text-align: center;
+        color: #0c4a6e;
+        margin-bottom: 30px;
+    }
+
+    /* Grid Cards */
+    .grid-container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        background-color: white;
+        border: 1px solid #ddd;
+        border-radius: 12px;
+        width: 250px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        padding: 20px;
+        transition: transform 0.3s, border-color 0.3s;
+        opacity: 0;
+        transform: translateY(30px);
+        animation: fadeUp 1s ease forwards;
+    }
+
+    /* Card Hover */
+    .card:hover {
+        transform: translateY(-10px);
+        border-color: #0ea5e9;
+    }
+
+    .card:nth-child(1) { animation-delay: 0.2s; }
+    .card:nth-child(2) { animation-delay: 0.4s; }
+    .card:nth-child(3) { animation-delay: 0.6s; }
+
+    @keyframes fadeUp {
+        0% { opacity: 0; transform: translateY(30px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .price {
+        font-size: 24px;
+        font-weight: bold;
+        color: #0369a1;
+        margin: 10px 0;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #1e293b;
+        color: white;
+        text-align: center;
+        padding: 30px 20px;
+        margin-top: 40px;
+    }
+
+    footer p {
+        margin: 5px 0;
+    }
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>All Time Memories</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Create Lifetime Memories</h2>
+    <p>Your journey begins here.</p>
+</section>
+
+<section id="destinations">
+    <h2>Featured Destinations</h2>
+    <div class="grid-container">
+        <div class="card">
+            <h3>Paris</h3>
+            <p>The city of love and lights.</p>
+        </div>
+        <div class="card">
+            <h3>Maldives</h3>
+            <p>Relax on beautiful beaches.</p>
+        </div>
+        <div class="card">
+            <h3>New York</h3>
+            <p>The city that never sleeps.</p>
+        </div>
+    </div>
+</section>
+
+<section id="packages">
+    <h2>Our Packages</h2>
+    <div class="grid-container">
+        <div class="card" style="border-top: 5px solid #0ea5e9;">
+            <h3>Basic</h3>
+            <p class="price">₹39,999</p>
+            <p>Flight + Hotel</p>
+        </div>
+        <div class="card" style="border-top: 5px solid #f59e0b;">
+            <h3>Premium</h3>
+            <p class="price">₹69,999</p>
+            <p>Flight + Hotel + Tours</p>
+        </div>
+        <div class="card" style="border-top: 5px solid #10b981;">
+            <h3>Luxury</h3>
+            <p class="price">₹89,999</p>
+            <p>All-Inclusive + Private Guide + top hotel</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Contact: info@All time explore.com</p>
+    <p>Phone: +12345 67890</p>
+    <p>&copy; 2026 All Time Memories</p>
+</footer>
+
+</body>
+</html>
